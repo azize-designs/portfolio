@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Your Name | Professional Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0b1120;
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #020617;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin: 15px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #020617;
+  color: #22c55e;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #22c55e;
+  margin-bottom: 40px;
+}
+
+/* CARDS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #020617;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #1e293b;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* SKILLS */
+.skill {
+  background: #020617;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+}
+
+.contact a {
+  color: #22c55e;
+  text-decoration: none;
+  font-size: 1.1rem;
+  display: block;
+  margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+  background: #020617;
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>Your Name</h1>
+    <p>Web Designer • Graphic Designer • Digital Marketer</p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am a creative and dedicated professional with experience in modern web design,
+      social media advertising, and graphic design. I help companies grow their brand
+      with clean, attractive, and conversion-focused designs.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="skill">HTML & CSS</div>
+    <div class="skill">Canva & Photoshop</div>
+    <div class="skill">Facebook & Instagram Ads</div>
+    <div class="skill">Ad Post & Banner Design</div>
+    <div class="skill">Landing Pages</div>
+    <div class="skill">Content Creation</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Social Media Ads</h3>
+      <p>High-converting Facebook & Instagram ad creatives.</p>
+    </div>
+    <div class="card">
+      <h3>Business Websites</h3>
+      <p>Responsive landing pages for companies.</p>
+    </div>
+    <div class="card">
+      <h3>Job & Promotion Posts</h3>
+      <p>Professional hiring & promotional designs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact">
+    <a href="mailto:your@email.com">📧 your@email.com</a>
+    <a href="https://wa.me/92XXXXXXXXXX">📱 WhatsApp: +92XXXXXXXXXX</a>
+  </div>
+</section>
+
+<footer>
+  © 2025 Your Name | Professional Portfolio
+</footer>
+
+</body>
+</html>
